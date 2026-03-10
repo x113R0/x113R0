@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey, Hi 👋
 
 <!--
 **x113R0/x113R0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
